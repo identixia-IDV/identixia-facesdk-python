@@ -1,7 +1,7 @@
 # Identixia FaceSDK for Python
 
 ```bash
-pip install identixia-facesdk==2.0.1
+pip install identixia-facesdk==2.0.3
 ```
 
 ```python
@@ -14,7 +14,7 @@ sdk = FaceSDK(library_for("/path/to/identixia-facesdk"))
 This package does not contain models. Download the edition you licensed:
 
 ```
-https://downloads.identixia.com/facesdk/2.0.1/models/
+https://downloads.identixia.com/facesdk/2.0.3/models/
 ```
 
 Ship `catalog.ixm`, the model files, `license.txt`, and `grant.json` with the app or server.
