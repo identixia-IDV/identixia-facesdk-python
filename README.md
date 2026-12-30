@@ -1,5 +1,10 @@
 # Identixia FaceSDK for Python
 
+Python SDK for face recognition, liveness detection, and biometric verification in backend and desktop applications.
+
+<!-- identixia-sample-links -->
+See the [Identixia Face SDK sample apps](https://github.com/identixia-IDV/identixia-face-samples) for platform examples and [release downloads](https://github.com/identixia-IDV/identixia-face-samples/releases).
+
 ```bash
 pip install identixia-facesdk==2.0.4
 ```
