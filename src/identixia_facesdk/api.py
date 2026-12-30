@@ -25,5 +25,5 @@ class FaceAPI:
         return self.call("/api/face/v1/faces/detect", {
             "schema": "ix.face/1",
             "operation": "detectFaces",
-            "input": {"image": {"data": image_b64}},
+            "input": {"image": {"base64": image_b64}},
         })

@@ -117,10 +117,11 @@ class FaceSDK:
         ctx = ctypes.c_void_p()
         out = ctypes.c_void_p()
         status = self.lib.ix_face_create(ctypes.byref(req), ctypes.byref(ctx), ctypes.byref(out))
-        if out:
-            self._read(out)
+        reply = self._read(out) if out else {}
         if status != 0 or not ctx:
-            raise RuntimeError("open failed")
+            error = reply.get("error") or {}
+            detail = error.get("message") or error.get("code") if isinstance(error, dict) else str(error)
+            raise RuntimeError(f"open failed (status {status})" + (f": {detail}" if detail else ""))
         return ctx
 
     def execute(self, ctx, request: dict, parts: dict[str, bytes] | None = None) -> dict:

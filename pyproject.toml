@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "identixia-facesdk"
-version = "2.0.3"
+version = "2.0.4"
 description = "Identixia FaceSDK Python binding for servers and desktops."
 readme = "README.md"
 license = { file = "LICENSE.txt" }
@@ -13,6 +13,9 @@ authors = [{ name = "Identixia", email = "contact@identixia.com" }]
 requires-python = ">=3.9"
 keywords = ["identixia", "face recognition", "liveness detection"]
 urls = { Homepage = "https://identixia.com", Repository = "https://github.com/identixia-IDV/identixia-facesdk-python" }
+
+[tool.setuptools]
+license-files = ["LICENSE.txt", "NOTICE"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
